@@ -6,5 +6,6 @@ Welcome to the DeviceLink wiki!
 Todo:
 
 * Button box with 4 buttons (a,b,c,d)
+* Status box
 * Message box
 * Command box
